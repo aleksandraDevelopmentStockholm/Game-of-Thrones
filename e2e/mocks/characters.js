@@ -1,0 +1,58 @@
+const characters = [
+  {
+    id: 0,
+    firstName: 'Daenerys',
+    lastName: 'Targaryen',
+    fullName: 'Daenerys Targaryen',
+    title: 'Mother of Dragons',
+    family: 'House Targaryen',
+    imageUrl: 'https://via.placeholder.com/200',
+  },
+  {
+    id: 1,
+    firstName: 'Jon',
+    lastName: 'Snow',
+    fullName: 'Jon Snow',
+    title: "Lord Commander of the Night's Watch",
+    family: 'House Stark',
+    imageUrl: 'https://via.placeholder.com/200',
+  },
+  {
+    id: 2,
+    firstName: 'Arya',
+    lastName: 'Stark',
+    fullName: 'Arya Stark',
+    title: 'No One',
+    family: 'House Stark',
+    imageUrl: 'https://via.placeholder.com/200',
+  },
+  {
+    id: 3,
+    firstName: 'Sansa',
+    lastName: 'Stark',
+    fullName: 'Sansa Stark',
+    title: 'Lady of Winterfell',
+    family: 'House Stark',
+    imageUrl: 'https://via.placeholder.com/200',
+  },
+  {
+    id: 4,
+    firstName: 'Tyrion',
+    lastName: 'Lannister',
+    fullName: 'Tyrion Lannister',
+    title: 'Hand of the Queen',
+    family: 'House Lannister',
+    imageUrl: 'https://via.placeholder.com/200',
+  },
+  {
+    id: 5,
+    firstName: 'Cersei',
+    lastName: 'Lannister',
+    fullName: 'Cersei Lannister',
+    title: 'Queen of the Seven Kingdoms',
+    family: 'House Lannister',
+    imageUrl: 'https://via.placeholder.com/200',
+  },
+];
+
+module.exports = { characters };
