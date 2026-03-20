@@ -19,7 +19,7 @@ test.describe('Search', () => {
 
     const suggestions = page.locator('[role="listbox"] [role="option"]');
     await expect(suggestions).toHaveCount(1);
-    await expect(suggestions.first()).toHaveText('House Lannister');
+    await expect(suggestions.first()).toHaveText('Lannister');
   });
 
   test('selects a suggestion with click', async ({ page }) => {
@@ -27,17 +27,17 @@ test.describe('Search', () => {
 
     const suggestion = page.locator('[role="listbox"] [role="option"]').first();
     await expect(suggestion).toBeVisible();
-    await expect(suggestion).toHaveText('House Lannister');
+    await expect(suggestion).toHaveText('Lannister');
 
     await suggestion.dispatchEvent('mousedown');
 
-    await expect(page.locator('#character-search')).toHaveValue('House Lannister');
+    await expect(page.locator('#character-search')).toHaveValue('Lannister');
     const cards = page.locator('a[href^="/character/"]');
     await expect(cards).toHaveCount(2);
   });
 
   test('navigates suggestions with keyboard', async ({ page }) => {
-    await page.fill('#character-search', 'House');
+    await page.fill('#character-search', 'Stark');
 
     await page.keyboard.press('ArrowDown');
     const active = page.locator('[role="option"][aria-selected="true"]');
@@ -45,7 +45,7 @@ test.describe('Search', () => {
 
     await page.keyboard.press('Enter');
     const value = await page.locator('#character-search').inputValue();
-    expect(value).toContain('House');
+    expect(value).toContain('Stark');
   });
 
   test('dismisses suggestions on Escape', async ({ page }) => {
